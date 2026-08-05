@@ -9,22 +9,6 @@ A to-do project succinctly organizes tasks, streamlining prioritization and work
   * CSS3
   * JavaScript
 
-
-#### Steps to Use:
-
----
-
-- Download or clone the repository
-
-```
-git clone https://github.com/VaibhavSuryavanshi93/To-do
-```
-
-- Go to the directory
-- Run the to-do file
-- Start Doing..!!
---- 
-
-## Screenshots 
+## Screenshots Output
 ![to-do](to-do.png)
 
