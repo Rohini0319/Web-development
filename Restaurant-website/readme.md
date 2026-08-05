@@ -32,37 +32,12 @@ CONTACT
 
 2. Install mongoDB Compass or not installing will be ok.
 
-### How to get the website on your local machine:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ed0a5824-c966-4d8c-9569-0cb3a77e3652" />
 
----
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c6a83a0b-6bb6-4f98-9bfe-43c6ae9645d4" />
 
-- Download or clone the repository
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0d9f7f9a-0087-4db8-8200-d4dcc74997a5" />
 
-```
-git clone https://github.com/Ayushparikh-code/Web-dev-mini-projects.git
-```
-
-- Go to the directory
-```
-cd Restaurant-website
-````
-
-- open the terminal 
-```
-ctrl+shift+`
-```
-
-- run the following command in the terminal.
-```
-npm install
-```
-
-- go to any browser and type the following in the search bar
-```
-localhost:3000
-```
-
-<br>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0f3a1521-3372-419c-b3af-b6dcb609e43c" />
 
 
-## Happy Coding!
