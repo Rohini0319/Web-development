@@ -36,8 +36,7 @@ CONTACT
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c6a83a0b-6bb6-4f98-9bfe-43c6ae9645d4" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0d9f7f9a-0087-4db8-8200-d4dcc74997a5" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b06982fe-4e84-4a57-a072-cd1c190c8692" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0f3a1521-3372-419c-b3af-b6dcb609e43c" />
 
 
